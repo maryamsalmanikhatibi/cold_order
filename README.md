@@ -12,7 +12,7 @@
 
 ## 👩‍💻 About Me
 
-Hello! I'm Mina, and I'm interested in **Data Science, Data Analysis, and Machine Learning**.
+Hello! I'm Maryam, and I'm interested in **Data Science, Data Analysis, and Machine Learning**.
 
 I enjoy working with data, discovering patterns, and building practical projects with Python. I'm continuously learning and improving my skills through hands-on projects.
 
