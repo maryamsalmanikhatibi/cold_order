@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Mina! 👋
+# Hi, I'm maryam! 👋
 
 ### Data Science | Machine Learning | Python
 
